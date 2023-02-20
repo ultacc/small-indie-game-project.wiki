@@ -1,0 +1,4 @@
+Welcome to the small-indie-game-project wiki!
+
+I have done a lot of learning for the front-end side of the creation of the project and have a lot of images of things like the game models I have been making in blender. For the project, I have learned how to do different things within blender that would contribute towards creating the assets I need. For example, I learned how to make hard surface and sculpted 3D models. I also learned many techniques, tools and plugins associated with both methods of 3D modelling. I also learned how texturing and learned how to optimise the 3D models for this. In order to also have animations, I learned how to animate. This also required me to learn how to apply weight painting and rigging, while needing to optimise my 3D models for these to work as intended.
+
